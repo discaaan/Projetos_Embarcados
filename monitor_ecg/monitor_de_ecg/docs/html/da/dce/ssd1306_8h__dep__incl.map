@@ -1,0 +1,7 @@
+<map id="include/ssd1306.h" name="include/ssd1306.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="15,5,142,32"/>
+<area shape="rect" id="Node000002" href="$d3/de0/monitor__de__ecg_8h.html" title=" " alt="" coords="13,80,144,123"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="81,48,81,80,76,80,76,48"/>
+<area shape="rect" id="Node000003" href="$dc/d17/monitor__de__ecg_8c.html" title="Implementação de monitor de ECG com comunicação Bluetooth na BitDogLab." alt="" coords="5,171,152,197"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="81,139,81,170,76,170,76,139"/>
+</map>

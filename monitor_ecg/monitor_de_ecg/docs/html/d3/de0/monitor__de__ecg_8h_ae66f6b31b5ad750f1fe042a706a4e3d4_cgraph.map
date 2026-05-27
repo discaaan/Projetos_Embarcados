@@ -1,0 +1,44 @@
+<map id="main" name="main">
+<area shape="rect" id="Node000001" title="Configura o sistema e executa o laço principal (máquina de estados)." alt="" coords="5,107,55,133"/>
+<area shape="rect" id="Node000002" href="$dc/d17/monitor__de__ecg_8c.html#af70831f77e53f25f784124a37f7e7c5e" title="Rotina de introdução do sistema." alt="" coords="103,56,191,83"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="54,107,99,87,101,92,56,112"/>
+<area shape="rect" id="Node000003" href="$d9/d94/ssd1306__i2c_8c.html#acc5a43ec9a35c7841e9f90761b9d7f7e" title=" " alt="" coords="442,179,569,205"/>
+<area shape="poly" id="edge10_Node000001_Node000003" title=" " alt="" coords="55,121,427,178,427,183,54,126"/>
+<area shape="rect" id="Node000007" href="$dc/d17/monitor__de__ecg_8c.html#ac5feaf63b515dd6f31759d6716b9b8bd" title="Define o estado dos LEDs do LED RGB." alt="" coords="267,107,355,133"/>
+<area shape="poly" id="edge11_Node000001_Node000007" title=" " alt="" coords="55,117,251,117,251,123,55,123"/>
+<area shape="rect" id="Node000008" href="$d9/d94/ssd1306__i2c_8c.html#a9a273c38bc5db3ac5df358ebb34e80c9" title=" " alt="" coords="239,5,383,32"/>
+<area shape="poly" id="edge23_Node000001_Node000008" title=" " alt="" coords="37,105,63,72,81,55,101,42,131,30,162,21,223,13,224,19,163,26,133,35,104,46,84,59,67,76,42,108"/>
+<area shape="rect" id="Node000011" href="$dc/d17/monitor__de__ecg_8c.html#a4fc01d736fe50cf5b977f755b675f11d" title="Configura o sitema." alt="" coords="120,284,174,311"/>
+<area shape="poly" id="edge12_Node000001_Node000011" title=" " alt="" coords="43,132,131,270,126,272,38,135"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="192,64,282,68,334,77,384,92,413,107,440,126,483,165,480,169,437,130,411,112,382,97,333,82,282,73,191,70"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="192,80,253,99,251,105,191,85"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="191,53,250,35,252,40,192,58"/>
+<area shape="rect" id="Node000004" href="$d9/d94/ssd1306__i2c_8c.html#a7e18a42742d08329312e5f45a7608baa" title=" " alt="" coords="652,179,796,205"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="569,189,637,189,637,195,569,195"/>
+<area shape="rect" id="Node000005" href="$d9/d94/ssd1306__i2c_8c.html#a030c7955bd0f952a30e95e121b068738" title=" " alt="" coords="628,235,821,261"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="561,203,656,228,654,233,560,209"/>
+<area shape="rect" id="Node000006" href="$d9/d94/ssd1306__i2c_8c.html#a2cc806c43bddcc51a8624cca4dfb0a73" title=" " alt="" coords="869,235,1038,261"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="821,245,853,245,853,251,821,251"/>
+<area shape="rect" id="Node000009" href="$d9/d94/ssd1306__i2c_8c.html#a5418dd7bdf136f08728e633cdfb2cd7d" title=" " alt="" coords="437,5,574,32"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="384,16,421,16,421,21,384,21"/>
+<area shape="rect" id="Node000010" href="$d9/d94/ssd1306__i2c_8c.html#ae64114fa2a37affebcc48180aab38bb2" title=" " alt="" coords="662,5,786,32"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="575,16,647,16,647,21,575,21"/>
+<area shape="rect" id="Node000012" href="$dc/d17/monitor__de__ecg_8c.html#a29d955cea25597c3c0ad1cf217a39fc8" title="Configura o ADC para leitura do sinal analógico do módulo AD8232." alt="" coords="270,411,352,437"/>
+<area shape="poly" id="edge13_Node000011_Node000012" title=" " alt="" coords="159,309,192,352,215,376,240,396,257,406,255,410,238,401,211,380,188,356,155,313"/>
+<area shape="rect" id="Node000014" href="$dc/d17/monitor__de__ecg_8c.html#a1381bd1948111145fa6f46d5bf14a83b" title="Configura a UART para comunicação Bluetooth." alt="" coords="254,208,368,235"/>
+<area shape="poly" id="edge15_Node000011_Node000014" title=" " alt="" coords="170,281,238,244,252,238,255,243,240,249,172,286"/>
+<area shape="rect" id="Node000015" href="$dc/d17/monitor__de__ecg_8c.html#a478570c10d2ac28aed89f4dc848e9989" title="Configura os botões A, B e C." alt="" coords="263,259,359,285"/>
+<area shape="poly" id="edge16_Node000011_Node000015" title=" " alt="" coords="174,291,247,279,248,284,175,296"/>
+<area shape="rect" id="Node000016" href="$dc/d17/monitor__de__ecg_8c.html#a98d68beab431566434b2775d48097ec9" title="Configura o display OLED." alt="" coords="260,309,362,336"/>
+<area shape="poly" id="edge17_Node000011_Node000016" title=" " alt="" coords="175,299,246,310,245,315,174,304"/>
+<area shape="rect" id="Node000019" href="$dc/d17/monitor__de__ecg_8c.html#a97e8840608552f259fbb4ac6659cb16d" title="Configura o LED RGB." alt="" coords="260,360,362,387"/>
+<area shape="poly" id="edge22_Node000011_Node000019" title=" " alt="" coords="172,309,240,346,255,352,252,357,238,350,170,314"/>
+<area shape="rect" id="Node000013" href="$dc/d17/monitor__de__ecg_8c.html#aeb81b028b0259660c406a689966c869e" title="Rotina de serviço de interrupção do ADC." alt="" coords="474,411,537,437"/>
+<area shape="poly" id="edge14_Node000012_Node000013" title=" " alt="" coords="352,421,458,421,458,427,352,427"/>
+<area shape="poly" id="edge19_Node000016_Node000003" title=" " alt="" coords="361,307,382,295,397,279,405,262,414,245,430,226,452,210,455,215,433,230,418,247,410,264,402,282,385,299,364,312"/>
+<area shape="rect" id="Node000017" href="$d9/d94/ssd1306__i2c_8c.html#ae5932cd62770dbfc045462197e471e05" title=" " alt="" coords="431,301,580,344"/>
+<area shape="poly" id="edge18_Node000016_Node000017" title=" " alt="" coords="362,320,416,320,416,325,362,325"/>
+<area shape="rect" id="Node000018" href="$d9/d94/ssd1306__i2c_8c.html#ab83a732f28055bd6835d031e13986f0b" title=" " alt="" coords="458,240,553,267"/>
+<area shape="poly" id="edge20_Node000016_Node000018" title=" " alt="" coords="351,306,382,295,451,270,453,275,384,300,352,311"/>
+<area shape="poly" id="edge21_Node000018_Node000005" title=" " alt="" coords="553,250,612,248,612,253,553,255"/>
+</map>

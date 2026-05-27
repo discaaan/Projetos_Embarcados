@@ -1,0 +1,26 @@
+var searchData=
+[
+  ['tag_0',['tag',['../d0/dfa/controle__de__acesso_8c.html#a64119c19f2dd5998c7c739a9fd6d81d5',1,'controle_de_acesso.c']]],
+  ['tag_5f0_1',['tag_0',['../d0/dfa/controle__de__acesso_8c.html#a0e96bb539482149369c5e7f547162a05',1,'controle_de_acesso.c']]],
+  ['tags_2',['tags',['../d0/dfa/controle__de__acesso_8c.html#ae676430f5bf5f3d5b3507f6b5af3317d',1,'controle_de_acesso.c']]],
+  ['tcountervalueregh_3',['TCounterValueRegH',['../d8/dce/mfrc522_8h.html#a7380aa98144f0d378c6ec0c5af89203aa8f13bc7128a45ed1633ca892c7a4b1b2',1,'mfrc522.h']]],
+  ['tcountervalueregl_4',['TCounterValueRegL',['../d8/dce/mfrc522_8h.html#a7380aa98144f0d378c6ec0c5af89203aaadad391e263f7ac82084e6c596993c68',1,'mfrc522.h']]],
+  ['testadcreg_5',['TestADCReg',['../d8/dce/mfrc522_8h.html#a7380aa98144f0d378c6ec0c5af89203aa1ea6e81ccd3e54c1239ad12ba5749782',1,'mfrc522.h']]],
+  ['testbusreg_6',['TestBusReg',['../d8/dce/mfrc522_8h.html#a7380aa98144f0d378c6ec0c5af89203aa6433267eb08d10b58cd800dbc7b529a8',1,'mfrc522.h']]],
+  ['testdac1reg_7',['TestDAC1Reg',['../d8/dce/mfrc522_8h.html#a7380aa98144f0d378c6ec0c5af89203aa98f407e6a830582438b3320f8380c972',1,'mfrc522.h']]],
+  ['testdac2reg_8',['TestDAC2Reg',['../d8/dce/mfrc522_8h.html#a7380aa98144f0d378c6ec0c5af89203aafd7e36154e09494a91968eb5ed44d93a',1,'mfrc522.h']]],
+  ['testpinenreg_9',['TestPinEnReg',['../d8/dce/mfrc522_8h.html#a7380aa98144f0d378c6ec0c5af89203aa37fb7feeab1070e258579f18299d1a9a',1,'mfrc522.h']]],
+  ['testpinvaluereg_10',['TestPinValueReg',['../d8/dce/mfrc522_8h.html#a7380aa98144f0d378c6ec0c5af89203aae7daeb54321b5d2e6aec7022a6c64416',1,'mfrc522.h']]],
+  ['testsel1reg_11',['TestSel1Reg',['../d8/dce/mfrc522_8h.html#a7380aa98144f0d378c6ec0c5af89203aaef0ca68ecd579bd9f22d5b8c9643e85f',1,'mfrc522.h']]],
+  ['testsel2reg_12',['TestSel2Reg',['../d8/dce/mfrc522_8h.html#a7380aa98144f0d378c6ec0c5af89203aade5ab9c9d45b382fa5dcffb45e021d1b',1,'mfrc522.h']]],
+  ['timer_13',['timer',['../d0/dfa/controle__de__acesso_8c.html#a7ae474b18c0014e59660021c8349871f',1,'controle_de_acesso.c']]],
+  ['tmodereg_14',['TModeReg',['../d8/dce/mfrc522_8h.html#a7380aa98144f0d378c6ec0c5af89203aa63c6304aa100bdbda65816f86aaff845',1,'mfrc522.h']]],
+  ['tprescalerreg_15',['TPrescalerReg',['../d8/dce/mfrc522_8h.html#a7380aa98144f0d378c6ec0c5af89203aa92457eb3976a0cbc964904c9b60c7472',1,'mfrc522.h']]],
+  ['treloadregh_16',['TReloadRegH',['../d8/dce/mfrc522_8h.html#a7380aa98144f0d378c6ec0c5af89203aa084a579945750baffc4ad06b303ce1dd',1,'mfrc522.h']]],
+  ['treloadregl_17',['TReloadRegL',['../d8/dce/mfrc522_8h.html#a7380aa98144f0d378c6ec0c5af89203aa721fa71eb399dd53002cd1ce57e0be68',1,'mfrc522.h']]],
+  ['tx_5fbuf_18',['Tx_Buf',['../d1/d9c/struct_m_f_r_c522___t.html#ada87391edf4df7367bfc304df0076ec4',1,'MFRC522_T']]],
+  ['txaskreg_19',['TxASKReg',['../d8/dce/mfrc522_8h.html#a7380aa98144f0d378c6ec0c5af89203aa2f299062821a1fd11ee4a00237067f9e',1,'mfrc522.h']]],
+  ['txcontrolreg_20',['TxControlReg',['../d8/dce/mfrc522_8h.html#a7380aa98144f0d378c6ec0c5af89203aa65213c0501e7190ce9199e213cc1df94',1,'mfrc522.h']]],
+  ['txmodereg_21',['TxModeReg',['../d8/dce/mfrc522_8h.html#a7380aa98144f0d378c6ec0c5af89203aae964bbe76df59c079d91d8d6661ed784',1,'mfrc522.h']]],
+  ['txselreg_22',['TxSelReg',['../d8/dce/mfrc522_8h.html#a7380aa98144f0d378c6ec0c5af89203aab1aacaadee01eb850fc75e349b8756fb',1,'mfrc522.h']]]
+];

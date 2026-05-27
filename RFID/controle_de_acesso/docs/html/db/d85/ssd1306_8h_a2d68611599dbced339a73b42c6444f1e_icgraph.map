@@ -1,0 +1,5 @@
+<map id="ssd1306_send_data" name="ssd1306_send_data">
+<area shape="rect" id="Node000001" title="Envia os dados ao display." alt="" coords="205,5,342,32"/>
+<area shape="rect" id="Node000002" href="$d9/d94/ssd1306__i2c_8c.html#a028efa52c1c2550dd072180d46dd3ea1" title="Desenha o bitmap (a ser fornecido em display_oled.c) no display." alt="" coords="5,5,157,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="189,21,157,21,157,16,189,16"/>
+</map>

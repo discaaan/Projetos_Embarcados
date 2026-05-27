@@ -1,0 +1,7 @@
+<map id="batalha&#45;naval.atacar" name="batalha&#45;naval.atacar">
+<area shape="rect" id="Node000001" title="Implementa a batalha." alt="" coords="5,47,144,73"/>
+<area shape="rect" id="Node000002" href="$de/ded/namespacebatalha-naval.html#afcef8b191335341ad8265bd691367a29" title="Apaga a matriz de LEDs." alt="" coords="202,5,343,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="144,46,186,39,187,44,145,51"/>
+<area shape="rect" id="Node000003" href="$de/ded/namespacebatalha-naval.html#a8be01a3f5f3c70a9d1ec49e15e8c815d" title="Atualiza a linha e a coluna do cursor de acordo com a movimentação do joystick." alt="" coords="192,72,353,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="145,69,176,74,175,80,144,74"/>
+</map>

@@ -1,0 +1,13 @@
+<map id="PCD_Authenticate" name="PCD_Authenticate">
+<area shape="rect" id="Node000001" title=" " alt="" coords="795,35,925,61"/>
+<area shape="rect" id="Node000002" href="$d1/dcf/mfrc522_8c.html#a927c56cd7e97d943be78e035de3c451f" title=" " alt="" coords="580,5,699,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="779,40,699,29,700,24,780,35"/>
+<area shape="rect" id="Node000003" href="$d1/dcf/mfrc522_8c.html#a50acc80c8a42e25423e6a48fc167f392" title=" " alt="" coords="532,56,747,99"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="780,61,747,66,747,60,779,56"/>
+<area shape="rect" id="Node000004" href="$d1/dcf/mfrc522_8c.html#ab365ce740ca8192702711ba0072ecb36" title=" " alt="" coords="294,56,484,99"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="517,80,485,80,485,75,517,75"/>
+<area shape="rect" id="Node000005" href="$d1/dcf/mfrc522_8c.html#ab4b1689db50116ae0fc884aa03851ab8" title=" " alt="" coords="103,64,246,91"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="279,80,246,80,246,75,279,75"/>
+<area shape="rect" id="Node000006" href="$d0/dfa/controle__de__acesso_8c.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Configura o sistema e executa o laço principal (máquina de estados)." alt="" coords="5,64,55,91"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="87,80,55,80,55,75,87,75"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="clear_leds" name="clear_leds">
+<area shape="rect" id="Node000001" title="Atribui valor nulo aos valores &quot;r&quot;, &quot;g&quot; e &quot;b&quot; de todos os LEDs da matriz." alt="" coords="5,5,86,32"/>
+<area shape="rect" id="Node000002" href="$d0/dfa/controle__de__acesso_8c.html#a56ee3d5d9856b6c5ca75c5a39d3bad53" title="Atribui a cor indicada pelos valores &quot;r&quot; (vermelho), &quot;g&quot; (verde) e &quot;b&quot; (azul) ao LED." alt="" coords="134,5,197,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="86,16,118,16,118,21,86,21"/>
+</map>

@@ -1,0 +1,9 @@
+<map id="PCD_StopCrypto1" name="PCD_StopCrypto1">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,31,136,57"/>
+<area shape="rect" id="Node000002" href="$d1/dcf/mfrc522_8c.html#af42cc441e932799b08b9afa103249e0d" title=" " alt="" coords="184,31,369,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="136,41,168,41,168,47,136,47"/>
+<area shape="rect" id="Node000003" href="$d1/dcf/mfrc522_8c.html#a36b15d86f0b4515756941de3690a5d0f" title=" " alt="" coords="417,5,554,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="369,30,401,26,402,31,370,35"/>
+<area shape="rect" id="Node000004" href="$d1/dcf/mfrc522_8c.html#af12d4652b1c770c2b1bf1e24017da784" title=" " alt="" coords="418,56,554,83"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="370,53,402,57,401,62,369,58"/>
+</map>

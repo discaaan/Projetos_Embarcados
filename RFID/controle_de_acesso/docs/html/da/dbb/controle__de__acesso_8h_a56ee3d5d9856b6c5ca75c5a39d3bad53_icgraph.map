@@ -1,0 +1,19 @@
+<map id="set_led" name="set_led">
+<area shape="rect" id="Node000001" title="Atribui a cor indicada pelos valores &quot;r&quot; (vermelho), &quot;g&quot; (verde) e &quot;b&quot; (azul) ao LED." alt="" coords="264,107,327,133"/>
+<area shape="rect" id="Node000002" href="$d0/dfa/controle__de__acesso_8c.html#ada0677fb5e7ef39af36e7d1712875348" title="Fornece feedback visual ao usuário em caso de espera." alt="" coords="124,5,195,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="271,97,245,71,214,46,194,35,197,30,218,42,249,67,275,93"/>
+<area shape="rect" id="Node000004" href="$d0/dfa/controle__de__acesso_8c.html#a4a2fc1570b3b50ed0feebdfc8b22981c" title="Atribui valor nulo aos valores &quot;r&quot;, &quot;g&quot; e &quot;b&quot; de todos os LEDs da matriz." alt="" coords="119,56,200,83"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="249,106,197,86,198,81,251,101"/>
+<area shape="rect" id="Node000005" href="$d0/dfa/controle__de__acesso_8c.html#a244df81143828fbd4b7dd7843f06114d" title="Fornece feedback visual em caso de configuração." alt="" coords="120,107,198,133"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="249,123,199,123,199,117,249,117"/>
+<area shape="rect" id="Node000006" href="$d0/dfa/controle__de__acesso_8c.html#aed45c404619392fb2df760262587d014" title="Fornece feedback visual e sonoro ao usuário em caso de negação do acesso." alt="" coords="108,157,210,184"/>
+<area shape="poly" id="edge7_Node000001_Node000006" title=" " alt="" coords="251,139,198,159,197,154,249,134"/>
+<area shape="rect" id="Node000007" href="$d0/dfa/controle__de__acesso_8c.html#a057627c60db453eed145248110333c77" title="Fornece feedback visual e sonoro ao usuário em caso de liberação do acesso." alt="" coords="103,208,216,235"/>
+<area shape="poly" id="edge9_Node000001_Node000007" title=" " alt="" coords="275,147,249,173,218,198,197,210,194,205,214,194,245,169,271,143"/>
+<area shape="rect" id="Node000003" href="$d0/dfa/controle__de__acesso_8c.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Configura o sistema e executa o laço principal (máquina de estados)." alt="" coords="5,107,55,133"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="112,41,104,46,69,77,44,108,40,104,66,74,101,42,109,37"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="110,91,56,113,54,108,108,86"/>
+<area shape="poly" id="edge6_Node000005_Node000003" title=" " alt="" coords="104,123,55,123,55,117,104,117"/>
+<area shape="poly" id="edge8_Node000006_Node000003" title=" " alt="" coords="108,154,54,132,56,127,110,149"/>
+<area shape="poly" id="edge10_Node000007_Node000003" title=" " alt="" coords="108,203,101,198,66,166,40,136,44,132,69,163,104,194,111,198"/>
+</map>

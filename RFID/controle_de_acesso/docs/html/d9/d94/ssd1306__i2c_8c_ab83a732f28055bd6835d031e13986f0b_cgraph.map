@@ -1,0 +1,7 @@
+<map id="ssd1306_init" name="ssd1306_init">
+<area shape="rect" id="Node000001" title="Cria a lista de comandos (com base nos endereços definidos em ssd1306_i2c.h) para a inicialização do ..." alt="" coords="5,5,100,32"/>
+<area shape="rect" id="Node000002" href="$d9/d94/ssd1306__i2c_8c.html#a030c7955bd0f952a30e95e121b068738" title="Envia uma lista de comandos ao hardware." alt="" coords="148,5,341,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="100,16,132,16,132,21,100,21"/>
+<area shape="rect" id="Node000003" href="$d9/d94/ssd1306__i2c_8c.html#a2cc806c43bddcc51a8624cca4dfb0a73" title="Processo de escrita do i2c espera um byte de controle, seguido por dados." alt="" coords="389,5,558,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="341,16,373,16,373,21,341,21"/>
+</map>

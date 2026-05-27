@@ -1,0 +1,14 @@
+<map id="PICC_REQA_or_WUPA" name="PICC_REQA_or_WUPA">
+<area shape="rect" id="Node000001" title=" " alt="" coords="559,31,724,57"/>
+<area shape="rect" id="Node000002" href="$d1/dcf/mfrc522_8c.html#adde9796abdc412301c431f9eb062b014" title=" " alt="" coords="392,5,511,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="544,34,511,29,512,24,544,28"/>
+<area shape="rect" id="Node000006" href="$d1/dcf/mfrc522_8c.html#aaec5eecc625edced74e35217e2c68672" title=" " alt="" coords="199,56,316,83"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="544,53,317,68,317,63,544,48"/>
+<area shape="rect" id="Node000003" href="$d1/dcf/mfrc522_8c.html#aa3d2eff160fe9cef4e97a46f4a308be9" title=" " alt="" coords="172,5,344,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="376,21,345,21,345,16,376,16"/>
+<area shape="rect" id="Node000004" href="$d0/dfa/controle__de__acesso_8c.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Configura o sistema e executa o laço principal (máquina de estados)." alt="" coords="40,5,89,32"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="156,21,90,21,90,16,156,16"/>
+<area shape="rect" id="Node000005" href="$d1/dcf/mfrc522_8c.html#a927c56cd7e97d943be78e035de3c451f" title=" " alt="" coords="5,56,124,83"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="190,39,119,58,118,53,189,34"/>
+<area shape="poly" id="edge6_Node000006_Node000005" title=" " alt="" coords="184,72,124,72,124,67,184,67"/>
+</map>

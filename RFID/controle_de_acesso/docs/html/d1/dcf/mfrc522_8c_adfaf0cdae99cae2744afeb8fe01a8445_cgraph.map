@@ -1,0 +1,5 @@
+<map id="PCD_ReadNRegister" name="PCD_ReadNRegister">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,153,32"/>
+<area shape="rect" id="Node000002" href="$d1/dcf/mfrc522_8c.html#a36b15d86f0b4515756941de3690a5d0f" title=" " alt="" coords="201,5,338,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="153,16,185,16,185,21,153,21"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="ssd1306_scroll" name="ssd1306_scroll">
+<area shape="rect" id="Node000001" title="Cria a lista de comandos para configurar o scrolling." alt="" coords="5,5,114,32"/>
+<area shape="rect" id="Node000002" href="$d9/d94/ssd1306__i2c_8c.html#a030c7955bd0f952a30e95e121b068738" title="Envia uma lista de comandos ao hardware." alt="" coords="162,5,355,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="114,16,146,16,146,21,114,21"/>
+<area shape="rect" id="Node000003" href="$d9/d94/ssd1306__i2c_8c.html#a2cc806c43bddcc51a8624cca4dfb0a73" title="Processo de escrita do i2c espera um byte de controle, seguido por dados." alt="" coords="403,5,572,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="355,16,387,16,387,21,355,21"/>
+</map>

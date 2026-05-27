@@ -1,0 +1,19 @@
+# Build
+build/
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+
+# Outros arquivos temporários
+*.log
+*.d
+*.exe
+*.lst
+*.out
+*.tmp
+
+# Python / SDK (se houver)
+__pycache__/
+*.pyc

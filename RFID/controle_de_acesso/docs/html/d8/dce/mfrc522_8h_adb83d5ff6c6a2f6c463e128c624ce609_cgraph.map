@@ -1,0 +1,7 @@
+<map id="PCD_SetRegisterBitMask" name="PCD_SetRegisterBitMask">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,31,180,57"/>
+<area shape="rect" id="Node000002" href="$d1/dcf/mfrc522_8c.html#a36b15d86f0b4515756941de3690a5d0f" title=" " alt="" coords="228,5,365,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="180,30,212,26,213,32,181,36"/>
+<area shape="rect" id="Node000003" href="$d1/dcf/mfrc522_8c.html#af12d4652b1c770c2b1bf1e24017da784" title=" " alt="" coords="228,56,364,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="181,52,213,56,213,62,180,58"/>
+</map>

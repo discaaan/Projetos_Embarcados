@@ -1,0 +1,31 @@
+# Ignorar arquivos de cache e compilados do Python.
+
+__pycache__/ 
+*.pyc 
+*.pyd 
+*.pyo
+
+# Ignorar arquivos temporários e de log.
+
+*.tmp 
+*.log 
+*.swp 
+*~ 
+
+# Ignorar arquivos específicos do Thonny (se gerados na raiz do projeto).
+
+*.ini 
+*.bak
+
+# Ignorar pastas de ambiente virtual.
+
+venv/ 
+.venv/
+
+# Ignorar conteúdo da pasta docs.
+
+docs/*
+
+# Não ignorar a pasta docs.
+
+!docs/.gitkeep

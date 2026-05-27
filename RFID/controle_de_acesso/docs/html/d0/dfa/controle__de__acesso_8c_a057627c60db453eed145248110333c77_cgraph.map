@@ -1,0 +1,23 @@
+<map id="permitir_acesso" name="permitir_acesso">
+<area shape="rect" id="Node000001" title="Fornece feedback visual e sonoro ao usuário em caso de liberação do acesso." alt="" coords="5,107,119,133"/>
+<area shape="rect" id="Node000002" href="$d0/dfa/controle__de__acesso_8c.html#ad2ccbbe0687672e069de86323281c5fc" title="Toca uma nota com o buzzer." alt="" coords="193,5,284,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="78,104,116,73,165,42,177,36,180,41,168,46,119,78,81,108"/>
+<area shape="rect" id="Node000003" href="$d9/d94/ssd1306__i2c_8c.html#acc5a43ec9a35c7841e9f90761b9d7f7e" title="Atualiza uma parte do display com uma área de renderização." alt="" coords="176,56,302,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="111,103,175,85,176,90,112,109"/>
+<area shape="rect" id="Node000007" href="$d0/dfa/controle__de__acesso_8c.html#a56ee3d5d9856b6c5ca75c5a39d3bad53" title="Atribui a cor indicada pelos valores &quot;r&quot; (vermelho), &quot;g&quot; (verde) e &quot;b&quot; (azul) ao LED." alt="" coords="207,107,270,133"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="119,117,191,117,191,123,119,123"/>
+<area shape="rect" id="Node000008" href="$d9/d94/ssd1306__i2c_8c.html#a9a273c38bc5db3ac5df358ebb34e80c9" title="Desenha uma string, chamando a função de desenhar caractere várias vezes." alt="" coords="167,157,311,184"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="112,131,176,150,175,155,111,137"/>
+<area shape="rect" id="Node000011" href="$d0/dfa/controle__de__acesso_8c.html#adfefdb9bd23d8f02f42c218006898c04" title="Envia os bytes de configuração (&quot;r&quot;, &quot;g&quot; e &quot;b&quot;) aos LEDs da matriz, acendendo/apagando os LEDs." alt="" coords="199,208,279,235"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="81,132,119,162,168,194,185,202,183,207,165,198,116,167,78,136"/>
+<area shape="rect" id="Node000004" href="$d9/d94/ssd1306__i2c_8c.html#a7e18a42742d08329312e5f45a7608baa" title="Copia buffer de referência num novo buffer, a fim de adicionar o byte de controle desde o início." alt="" coords="384,31,528,57"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="302,59,368,52,368,57,302,65"/>
+<area shape="rect" id="Node000005" href="$d9/d94/ssd1306__i2c_8c.html#a030c7955bd0f952a30e95e121b068738" title="Envia uma lista de comandos ao hardware." alt="" coords="359,81,552,108"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="302,74,344,79,343,84,302,79"/>
+<area shape="rect" id="Node000006" href="$d9/d94/ssd1306__i2c_8c.html#a2cc806c43bddcc51a8624cca4dfb0a73" title="Processo de escrita do i2c espera um byte de controle, seguido por dados." alt="" coords="600,81,770,108"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="552,92,585,92,585,97,552,97"/>
+<area shape="rect" id="Node000009" href="$d9/d94/ssd1306__i2c_8c.html#a5418dd7bdf136f08728e633cdfb2cd7d" title="Desenha um único caractere no display." alt="" coords="387,157,524,184"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="311,168,372,168,372,173,311,173"/>
+<area shape="rect" id="Node000010" href="$d9/d94/ssd1306__i2c_8c.html#ae64114fa2a37affebcc48180aab38bb2" title="Adquire os pixels para um caractere (de acordo com ssd1306_font.h)." alt="" coords="623,157,747,184"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="524,168,607,168,607,173,524,173"/>
+</map>

@@ -1,0 +1,18 @@
+<map id="MIFARE_Read" name="MIFARE_Read">
+<area shape="rect" id="Node000001" title=" " alt="" coords="795,85,904,112"/>
+<area shape="rect" id="Node000002" href="$d1/dcf/mfrc522_8c.html#adc82e3fd2274353622db0f692288442e" title=" " alt="" coords="574,5,705,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="812,79,746,46,705,34,706,29,748,42,815,75"/>
+<area shape="rect" id="Node000003" href="$d1/dcf/mfrc522_8c.html#a927c56cd7e97d943be78e035de3c451f" title=" " alt="" coords="580,56,699,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="779,92,699,80,700,75,780,86"/>
+<area shape="rect" id="Node000004" href="$d1/dcf/mfrc522_8c.html#a50acc80c8a42e25423e6a48fc167f392" title=" " alt="" coords="532,107,747,149"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="779,111,747,116,747,110,779,106"/>
+<area shape="rect" id="Node000008" href="$d1/dcf/mfrc522_8c.html#adf26ead16a345287a914ac2c81777f5c" title=" " alt="" coords="297,171,481,213"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="821,124,787,146,748,164,680,181,609,192,542,197,482,198,482,193,542,192,609,187,678,176,746,159,784,141,818,119"/>
+<area shape="rect" id="Node000005" href="$d1/dcf/mfrc522_8c.html#ab365ce740ca8192702711ba0072ecb36" title=" " alt="" coords="294,104,484,147"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="517,129,485,129,485,124,517,124"/>
+<area shape="rect" id="Node000006" href="$d1/dcf/mfrc522_8c.html#ab4b1689db50116ae0fc884aa03851ab8" title=" " alt="" coords="103,145,246,172"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="279,145,247,150,246,145,278,140"/>
+<area shape="rect" id="Node000007" href="$d0/dfa/controle__de__acesso_8c.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Configura o sistema e executa o laço principal (máquina de estados)." alt="" coords="5,145,55,172"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="87,161,55,161,55,156,87,156"/>
+<area shape="poly" id="edge8_Node000008_Node000006" title=" " alt="" coords="281,178,246,172,247,167,282,173"/>
+</map>

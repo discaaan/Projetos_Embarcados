@@ -1,0 +1,9 @@
+<map id="calculate_render_area_buffer_length" name="calculate_render_area_buffer_length">
+<area shape="rect" id="Node000001" title="Calcular quanto do buffer será destinado à área de renderização." alt="" coords="353,5,502,48"/>
+<area shape="rect" id="Node000002" href="$d0/dfa/controle__de__acesso_8c.html#a98d68beab431566434b2775d48097ec9" title="Configura o display OLED." alt="" coords="204,13,305,40"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="338,29,306,29,306,24,338,24"/>
+<area shape="rect" id="Node000003" href="$d0/dfa/controle__de__acesso_8c.html#a4fc01d736fe50cf5b977f755b675f11d" title="Configura o sitema." alt="" coords="103,13,156,40"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="188,29,157,29,157,24,188,24"/>
+<area shape="rect" id="Node000004" href="$d0/dfa/controle__de__acesso_8c.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Configura o sistema e executa o laço principal (máquina de estados)." alt="" coords="5,13,55,40"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="87,29,55,29,55,24,87,24"/>
+</map>

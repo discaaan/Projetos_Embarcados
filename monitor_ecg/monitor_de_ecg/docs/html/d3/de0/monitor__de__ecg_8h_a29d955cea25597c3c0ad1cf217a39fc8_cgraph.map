@@ -1,0 +1,5 @@
+<map id="setup_adc" name="setup_adc">
+<area shape="rect" id="Node000001" title="Configura o ADC para leitura do sinal analógico do módulo AD8232." alt="" coords="5,5,87,32"/>
+<area shape="rect" id="Node000002" href="$dc/d17/monitor__de__ecg_8c.html#aeb81b028b0259660c406a689966c869e" title="Rotina de serviço de interrupção do ADC." alt="" coords="135,5,198,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="87,16,119,16,119,21,87,21"/>
+</map>

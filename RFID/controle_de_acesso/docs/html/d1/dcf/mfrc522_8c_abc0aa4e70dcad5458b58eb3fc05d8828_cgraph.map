@@ -1,0 +1,7 @@
+<map id="PCD_AntennaOn" name="PCD_AntennaOn">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,31,128,57"/>
+<area shape="rect" id="Node000002" href="$d1/dcf/mfrc522_8c.html#a36b15d86f0b4515756941de3690a5d0f" title=" " alt="" coords="176,5,313,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="128,33,160,28,161,33,128,38"/>
+<area shape="rect" id="Node000003" href="$d1/dcf/mfrc522_8c.html#af12d4652b1c770c2b1bf1e24017da784" title=" " alt="" coords="176,56,312,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="128,50,161,55,161,60,128,55"/>
+</map>

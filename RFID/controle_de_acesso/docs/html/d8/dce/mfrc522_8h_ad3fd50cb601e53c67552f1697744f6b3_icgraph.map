@@ -1,0 +1,7 @@
+<map id="PICC_ReadCardSerial" name="PICC_ReadCardSerial">
+<area shape="rect" id="Node000001" title=" " alt="" coords="172,31,325,57"/>
+<area shape="rect" id="Node000002" href="$d0/dfa/controle__de__acesso_8c.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Configura o sistema e executa o laço principal (máquina de estados)." alt="" coords="40,5,89,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="156,34,89,25,90,19,157,29"/>
+<area shape="rect" id="Node000003" href="$d1/dcf/mfrc522_8c.html#a927c56cd7e97d943be78e035de3c451f" title=" " alt="" coords="5,56,124,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="157,59,125,64,124,59,156,54"/>
+</map>

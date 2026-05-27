@@ -1,0 +1,7 @@
+<map id="batalha&#45;naval.posicoes_dos_barcos" name="batalha&#45;naval.posicoes_dos_barcos">
+<area shape="rect" id="Node000001" title="Implementa a etapa de posicionamento dos barcos." alt="" coords="5,39,160,81"/>
+<area shape="rect" id="Node000002" href="$de/ded/namespacebatalha-naval.html#afcef8b191335341ad8265bd691367a29" title="Apaga a matriz de LEDs." alt="" coords="218,5,359,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="160,45,202,38,203,43,160,50"/>
+<area shape="rect" id="Node000003" href="$de/ded/namespacebatalha-naval.html#a8be01a3f5f3c70a9d1ec49e15e8c815d" title="Atualiza a linha e a coluna do cursor de acordo com a movimentação do joystick." alt="" coords="208,72,369,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="160,70,193,75,192,80,160,75"/>
+</map>

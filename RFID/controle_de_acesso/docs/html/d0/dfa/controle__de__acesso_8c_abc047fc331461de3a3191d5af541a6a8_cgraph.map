@@ -1,0 +1,7 @@
+<map id="setup_buttons" name="setup_buttons">
+<area shape="rect" id="Node000001" title="Configura os botões A, B e C." alt="" coords="5,5,109,32"/>
+<area shape="rect" id="Node000002" href="$d0/dfa/controle__de__acesso_8c.html#a01b12dfb0b7925621d72c918e5a67ead" title="Rotina de serviço de interrupção dos botões A, B e C." alt="" coords="157,5,221,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="109,16,141,16,141,21,109,21"/>
+<area shape="rect" id="Node000003" href="$d0/dfa/controle__de__acesso_8c.html#a7fcd5accd7ea6dcf94ca179b5b654a6c" title="Debounce dos botões A, B e C." alt="" coords="269,5,346,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="221,16,253,16,253,21,221,21"/>
+</map>

@@ -1,0 +1,11 @@
+<map id="setup_display" name="setup_display">
+<area shape="rect" id="Node000001" title="Configura o display OLED." alt="" coords="5,43,107,69"/>
+<area shape="rect" id="Node000002" href="$d9/d94/ssd1306__i2c_8c.html#ae5932cd62770dbfc045462197e471e05" title="Calcular quanto do buffer será destinado à área de renderização." alt="" coords="155,5,303,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="107,45,139,39,140,45,107,50"/>
+<area shape="rect" id="Node000003" href="$d9/d94/ssd1306__i2c_8c.html#ab83a732f28055bd6835d031e13986f0b" title="Cria a lista de comandos (com base nos endereços definidos em ssd1306_i2c.h) para a inicialização do ..." alt="" coords="182,72,276,99"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="107,62,167,72,167,78,107,67"/>
+<area shape="rect" id="Node000004" href="$d9/d94/ssd1306__i2c_8c.html#a030c7955bd0f952a30e95e121b068738" title="Envia uma lista de comandos ao hardware." alt="" coords="351,72,544,99"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="277,83,336,83,336,88,277,88"/>
+<area shape="rect" id="Node000005" href="$d9/d94/ssd1306__i2c_8c.html#a2cc806c43bddcc51a8624cca4dfb0a73" title="Processo de escrita do i2c espera um byte de controle, seguido por dados." alt="" coords="592,72,762,99"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="544,83,577,83,577,88,544,88"/>
+</map>

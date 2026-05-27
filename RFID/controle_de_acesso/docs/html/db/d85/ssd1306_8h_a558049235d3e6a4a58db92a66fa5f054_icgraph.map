@@ -1,0 +1,27 @@
+<map id="ssd1306_send_command" name="ssd1306_send_command">
+<area shape="rect" id="Node000001" title="Processo de escrita do i2c espera um byte de controle, seguido por dados." alt="" coords="836,176,1005,203"/>
+<area shape="rect" id="Node000002" href="$d9/d94/ssd1306__i2c_8c.html#a030c7955bd0f952a30e95e121b068738" title="Envia uma lista de comandos ao hardware." alt="" coords="595,176,788,203"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="821,192,788,192,788,187,821,187"/>
+<area shape="rect" id="Node000003" href="$d9/d94/ssd1306__i2c_8c.html#acc5a43ec9a35c7841e9f90761b9d7f7e" title="Atualiza uma parte do display com uma área de renderização." alt="" coords="264,107,390,133"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="602,175,390,135,391,129,603,170"/>
+<area shape="rect" id="Node000008" href="$d9/d94/ssd1306__i2c_8c.html#ab83a732f28055bd6835d031e13986f0b" title="Cria a lista de comandos (com base nos endereços definidos em ssd1306_i2c.h) para a inicialização do ..." alt="" coords="445,176,540,203"/>
+<area shape="poly" id="edge10_Node000002_Node000008" title=" " alt="" coords="579,192,540,192,540,187,579,187"/>
+<area shape="rect" id="Node000011" href="$d9/d94/ssd1306__i2c_8c.html#ab0235b4eac85ec2c85361cf4ba4a4fef" title="Cria a lista de comandos para configurar o scrolling." alt="" coords="438,227,547,253"/>
+<area shape="poly" id="edge14_Node000002_Node000011" title=" " alt="" coords="622,210,548,229,546,224,620,205"/>
+<area shape="rect" id="Node000004" href="$d0/dfa/controle__de__acesso_8c.html#ac1486c1dea925018d24334240a13261e" title="Limpa o display OLED." alt="" coords="111,5,208,32"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="291,100,215,53,184,35,186,30,217,48,293,96"/>
+<area shape="rect" id="Node000005" href="$d0/dfa/controle__de__acesso_8c.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Configura o sistema e executa o laço principal (máquina de estados)." alt="" coords="5,107,55,133"/>
+<area shape="poly" id="edge5_Node000003_Node000005" title=" " alt="" coords="261,105,216,97,159,92,103,97,56,112,54,107,102,92,159,87,216,92,262,100"/>
+<area shape="rect" id="Node000006" href="$d0/dfa/controle__de__acesso_8c.html#aed45c404619392fb2df760262587d014" title="Fornece feedback visual e sonoro ao usuário em caso de negação do acesso." alt="" coords="108,107,210,133"/>
+<area shape="poly" id="edge6_Node000003_Node000006" title=" " alt="" coords="248,123,211,123,211,117,248,117"/>
+<area shape="rect" id="Node000007" href="$d0/dfa/controle__de__acesso_8c.html#a057627c60db453eed145248110333c77" title="Fornece feedback visual e sonoro ao usuário em caso de liberação do acesso." alt="" coords="103,157,216,184"/>
+<area shape="poly" id="edge8_Node000003_Node000007" title=" " alt="" coords="266,141,207,159,205,154,265,136"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="120,42,104,53,72,81,46,108,42,104,68,77,101,49,117,38"/>
+<area shape="poly" id="edge7_Node000006_Node000005" title=" " alt="" coords="93,123,55,123,55,117,93,117"/>
+<area shape="poly" id="edge9_Node000007_Node000005" title=" " alt="" coords="108,154,54,132,56,127,110,149"/>
+<area shape="rect" id="Node000009" href="$d0/dfa/controle__de__acesso_8c.html#a98d68beab431566434b2775d48097ec9" title="Configura o display OLED." alt="" coords="276,183,378,209"/>
+<area shape="poly" id="edge11_Node000008_Node000009" title=" " alt="" coords="430,195,378,197,378,191,430,189"/>
+<area shape="rect" id="Node000010" href="$d0/dfa/controle__de__acesso_8c.html#a4fc01d736fe50cf5b977f755b675f11d" title="Configura o sitema." alt="" coords="133,208,186,235"/>
+<area shape="poly" id="edge12_Node000009_Node000010" title=" " alt="" coords="262,209,187,220,186,215,261,203"/>
+<area shape="poly" id="edge13_Node000010_Node000005" title=" " alt="" coords="117,208,101,198,66,166,40,136,44,132,69,163,104,194,120,203"/>
+</map>

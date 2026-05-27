@@ -1,0 +1,9 @@
+<map id="PICC_RequestA" name="PICC_RequestA">
+<area shape="rect" id="Node000001" title=" " alt="" coords="392,31,511,57"/>
+<area shape="rect" id="Node000002" href="$d1/dcf/mfrc522_8c.html#aa3d2eff160fe9cef4e97a46f4a308be9" title=" " alt="" coords="172,31,344,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="376,47,345,47,345,41,376,41"/>
+<area shape="rect" id="Node000003" href="$d0/dfa/controle__de__acesso_8c.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Configura o sistema e executa o laço principal (máquina de estados)." alt="" coords="40,5,89,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="156,33,89,24,90,19,157,28"/>
+<area shape="rect" id="Node000004" href="$d1/dcf/mfrc522_8c.html#a927c56cd7e97d943be78e035de3c451f" title=" " alt="" coords="5,56,124,83"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="157,60,125,64,124,59,156,55"/>
+</map>

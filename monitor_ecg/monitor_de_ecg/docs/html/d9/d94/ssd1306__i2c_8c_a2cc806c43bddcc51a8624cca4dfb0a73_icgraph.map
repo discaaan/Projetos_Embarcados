@@ -1,0 +1,22 @@
+<map id="ssd1306_send_command" name="ssd1306_send_command">
+<area shape="rect" id="Node000001" title=" " alt="" coords="804,107,973,133"/>
+<area shape="rect" id="Node000002" href="$d9/d94/ssd1306__i2c_8c.html#a030c7955bd0f952a30e95e121b068738" title=" " alt="" coords="563,107,756,133"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="789,123,756,123,756,117,789,117"/>
+<area shape="rect" id="Node000003" href="$d9/d94/ssd1306__i2c_8c.html#acc5a43ec9a35c7841e9f90761b9d7f7e" title=" " alt="" coords="388,56,515,83"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="586,105,509,86,510,81,587,100"/>
+<area shape="rect" id="Node000008" href="$d9/d94/ssd1306__i2c_8c.html#ab83a732f28055bd6835d031e13986f0b" title=" " alt="" coords="404,107,499,133"/>
+<area shape="poly" id="edge9_Node000002_Node000008" title=" " alt="" coords="547,123,499,123,499,117,547,117"/>
+<area shape="rect" id="Node000009" href="$d9/d94/ssd1306__i2c_8c.html#ab0235b4eac85ec2c85361cf4ba4a4fef" title=" " alt="" coords="397,157,506,184"/>
+<area shape="poly" id="edge11_Node000002_Node000009" title=" " alt="" coords="587,140,507,160,505,155,586,135"/>
+<area shape="rect" id="Node000004" href="$dc/d17/monitor__de__ecg_8c.html#af70831f77e53f25f784124a37f7e7c5e" title="Rotina de introdução do sistema." alt="" coords="103,5,191,32"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="373,59,340,53,191,28,192,23,341,48,374,54"/>
+<area shape="rect" id="Node000005" href="$dc/d17/monitor__de__ecg_8c.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Configura o sistema e executa o laço principal (máquina de estados)." alt="" coords="5,56,55,83"/>
+<area shape="poly" id="edge5_Node000003_Node000005" title=" " alt="" coords="373,72,55,72,55,67,373,67"/>
+<area shape="rect" id="Node000006" href="$dc/d17/monitor__de__ecg_8c.html#a98d68beab431566434b2775d48097ec9" title="Configura o display OLED." alt="" coords="239,107,340,133"/>
+<area shape="poly" id="edge6_Node000003_Node000006" title=" " alt="" coords="393,90,336,109,334,104,391,85"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="102,41,56,61,54,56,100,36"/>
+<area shape="rect" id="Node000007" href="$dc/d17/monitor__de__ecg_8c.html#a4fc01d736fe50cf5b977f755b675f11d" title="Configura o sitema." alt="" coords="120,107,174,133"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="223,123,174,123,174,117,223,117"/>
+<area shape="poly" id="edge8_Node000007_Node000005" title=" " alt="" coords="105,105,54,82,56,77,107,100"/>
+<area shape="poly" id="edge10_Node000008_Node000006" title=" " alt="" coords="389,123,341,123,341,117,389,117"/>
+</map>

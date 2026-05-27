@@ -1,0 +1,16 @@
+<map id="PCD_SetAntennaGain" name="PCD_SetAntennaGain">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,56,158,83"/>
+<area shape="rect" id="Node000002" href="$d1/dcf/mfrc522_8c.html#af42cc441e932799b08b9afa103249e0d" title=" " alt="" coords="206,107,391,133"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="143,81,224,100,223,105,141,86"/>
+<area shape="rect" id="Node000005" href="$d1/dcf/mfrc522_8c.html#adfa089e6b24d306d435af00073a8d91e" title=" " alt="" coords="222,5,375,32"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="141,53,223,34,224,39,143,58"/>
+<area shape="rect" id="Node000006" href="$d1/dcf/mfrc522_8c.html#adb83d5ff6c6a2f6c463e128c624ce609" title=" " alt="" coords="211,56,386,83"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="158,67,196,67,196,72,158,72"/>
+<area shape="rect" id="Node000003" href="$d1/dcf/mfrc522_8c.html#a36b15d86f0b4515756941de3690a5d0f" title=" " alt="" coords="439,56,576,83"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="356,103,434,84,435,89,357,109"/>
+<area shape="rect" id="Node000004" href="$d1/dcf/mfrc522_8c.html#af12d4652b1c770c2b1bf1e24017da784" title=" " alt="" coords="440,107,576,133"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="392,117,424,117,424,123,392,123"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="357,30,435,49,434,54,356,35"/>
+<area shape="poly" id="edge7_Node000006_Node000003" title=" " alt="" coords="386,67,423,67,423,72,386,72"/>
+<area shape="poly" id="edge8_Node000006_Node000004" title=" " alt="" coords="357,81,435,100,434,105,356,86"/>
+</map>

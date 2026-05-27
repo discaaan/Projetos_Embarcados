@@ -1,0 +1,9 @@
+<map id="include/mfrc522.h" name="include/mfrc522.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="99,5,223,32"/>
+<area shape="rect" id="Node000002" href="$da/dbb/controle__de__acesso_8h.html" title=" " alt="" coords="24,80,157,123"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="142,46,110,82,106,78,138,42"/>
+<area shape="rect" id="Node000004" href="$d1/dcf/mfrc522_8c.html" title=" " alt="" coords="181,88,282,115"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="184,42,223,86,219,90,180,45"/>
+<area shape="rect" id="Node000003" href="$d0/dfa/controle__de__acesso_8c.html" title="Implementação de um sistema de controle de acesso físico com autenticação via cartão RFID." alt="" coords="5,171,176,197"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="93,139,93,170,88,170,88,139"/>
+</map>

@@ -1,0 +1,9 @@
+<map id="ssd1306_command" name="ssd1306_command">
+<area shape="rect" id="Node000001" title="Comando de configuração com base na estrutura ssd1306_t." alt="" coords="390,31,524,57"/>
+<area shape="rect" id="Node000002" href="$d9/d94/ssd1306__i2c_8c.html#a9e50a2b01dd8c9b30cd05e14d7daf331" title="Função de configuração do display para o caso do bitmap." alt="" coords="217,5,330,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="374,35,329,29,330,24,375,30"/>
+<area shape="rect" id="Node000003" href="$d9/d94/ssd1306__i2c_8c.html#a2d68611599dbced339a73b42c6444f1e" title="Envia os dados ao display." alt="" coords="205,56,342,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="375,58,343,63,342,57,374,53"/>
+<area shape="rect" id="Node000004" href="$d9/d94/ssd1306__i2c_8c.html#a028efa52c1c2550dd072180d46dd3ea1" title="Desenha o bitmap (a ser fornecido em display_oled.c) no display." alt="" coords="5,56,157,83"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="189,72,157,72,157,67,189,67"/>
+</map>

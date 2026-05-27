@@ -1,0 +1,9 @@
+<map id="PCD_AntennaOff" name="PCD_AntennaOff">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,31,128,57"/>
+<area shape="rect" id="Node000002" href="$d1/dcf/mfrc522_8c.html#af42cc441e932799b08b9afa103249e0d" title=" " alt="" coords="176,31,361,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="128,41,160,41,160,47,128,47"/>
+<area shape="rect" id="Node000003" href="$d1/dcf/mfrc522_8c.html#a36b15d86f0b4515756941de3690a5d0f" title=" " alt="" coords="409,5,546,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="361,30,393,26,394,31,362,35"/>
+<area shape="rect" id="Node000004" href="$d1/dcf/mfrc522_8c.html#af12d4652b1c770c2b1bf1e24017da784" title=" " alt="" coords="410,56,546,83"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="362,53,394,57,393,62,361,58"/>
+</map>

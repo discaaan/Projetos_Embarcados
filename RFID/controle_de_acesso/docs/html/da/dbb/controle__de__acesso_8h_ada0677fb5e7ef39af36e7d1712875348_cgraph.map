@@ -1,0 +1,7 @@
+<map id="aguardar" name="aguardar">
+<area shape="rect" id="Node000001" title="Fornece feedback visual ao usuário em caso de espera." alt="" coords="5,31,77,57"/>
+<area shape="rect" id="Node000002" href="$d0/dfa/controle__de__acesso_8c.html#a56ee3d5d9856b6c5ca75c5a39d3bad53" title="Atribui a cor indicada pelos valores &quot;r&quot; (vermelho), &quot;g&quot; (verde) e &quot;b&quot; (azul) ao LED." alt="" coords="133,5,196,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="76,34,117,26,118,31,77,39"/>
+<area shape="rect" id="Node000003" href="$d0/dfa/controle__de__acesso_8c.html#adfefdb9bd23d8f02f42c218006898c04" title="Envia os bytes de configuração (&quot;r&quot;, &quot;g&quot; e &quot;b&quot;) aos LEDs da matriz, acendendo/apagando os LEDs." alt="" coords="125,56,205,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="77,49,110,55,109,61,76,54"/>
+</map>

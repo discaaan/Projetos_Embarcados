@@ -1,0 +1,35 @@
+# Ignorar o conteúdo de build,
+
+build/*
+
+# mas não a pasta.
+
+!build/.gitkeep
+
+# Configuração do VS Code.
+
+!.vscode/*
+
+# Logs.
+
+*.log
+
+# Backups.
+
+*~ 
+*.swp
+
+# Doxygen.
+
+# Ignorar o conteúdo de docs,
+
+# docs/* # Optou-se por não ignorar a documentação para facilitar a avaliação. A execução do Doxygen foi um pouco demorada devido aos gráficos.
+
+# mas não a pasta.
+
+# !docs/.gitkeep
+
+# Outros.
+
+.DS_Store 
+Thumbs.db

@@ -1,0 +1,7 @@
+<map id="PICC_DumpDetailsToSerial" name="PICC_DumpDetailsToSerial">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,31,190,57"/>
+<area shape="rect" id="Node000002" href="$d1/dcf/mfrc522_8c.html#a9208cafa971ea937514e22aa2912f34c" title=" " alt="" coords="255,5,366,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="189,30,240,24,240,30,190,36"/>
+<area shape="rect" id="Node000003" href="$d1/dcf/mfrc522_8c.html#aa7f44169a793f4e3be931addbc1e7b7d" title=" " alt="" coords="238,56,383,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="190,52,223,56,222,62,189,58"/>
+</map>

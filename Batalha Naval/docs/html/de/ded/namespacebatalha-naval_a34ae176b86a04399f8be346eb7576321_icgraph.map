@@ -1,0 +1,5 @@
+<map id="batalha&#45;naval.led" name="batalha&#45;naval.led">
+<area shape="rect" id="Node000001" title="Acende o LED RGB na cor indicada pelos valores de r (vermelho), g (verde) e b (azul) na escala 0&#45;255." alt="" coords="216,5,335,32"/>
+<area shape="rect" id="Node000002" href="$de/ded/namespacebatalha-naval.html#a2411ca0fb84d6b557da71b3fb8f75f07" title="Faz uma introdução visual do jogo, isto é, escreve o nome no display e faz o logotipo (barco) piscar ..." alt="" coords="5,5,168,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="200,21,168,21,168,16,200,16"/>
+</map>

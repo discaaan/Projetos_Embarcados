@@ -1,0 +1,5 @@
+<map id="ssd1306_send_data" name="ssd1306_send_data">
+<area shape="rect" id="Node000001" title="Envia os dados ao display." alt="" coords="5,5,143,32"/>
+<area shape="rect" id="Node000002" href="$d9/d94/ssd1306__i2c_8c.html#a50ff8458e3b2dd7c441106df048d6284" title="Comando de configuração com base na estrutura ssd1306_t." alt="" coords="191,5,325,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="143,16,176,16,176,21,143,21"/>
+</map>

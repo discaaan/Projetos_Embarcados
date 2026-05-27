@@ -1,0 +1,14 @@
+<map id="setup_rfid" name="setup_rfid">
+<area shape="rect" id="Node000001" title="Configura o módulo RFID." alt="" coords="5,31,84,57"/>
+<area shape="rect" id="Node000002" href="$d1/dcf/mfrc522_8c.html#a93854fc0889104f59b72f7b595111452" title=" " alt="" coords="132,5,238,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="84,34,116,28,117,34,85,40"/>
+<area shape="rect" id="Node000003" href="$d1/dcf/mfrc522_8c.html#a9035c32c8ee96b1b1c03e0c4f7a10266" title=" " alt="" coords="147,56,222,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="85,48,133,57,132,62,84,54"/>
+<area shape="rect" id="Node000004" href="$d1/dcf/mfrc522_8c.html#abc0aa4e70dcad5458b58eb3fc05d8828" title=" " alt="" coords="286,31,408,57"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="222,61,270,53,271,59,223,66"/>
+<area shape="rect" id="Node000006" href="$d1/dcf/mfrc522_8c.html#af12d4652b1c770c2b1bf1e24017da784" title=" " alt="" coords="457,81,593,108"/>
+<area shape="poly" id="edge6_Node000003_Node000006" title=" " alt="" coords="223,69,442,86,442,91,223,75"/>
+<area shape="rect" id="Node000005" href="$d1/dcf/mfrc522_8c.html#a36b15d86f0b4515756941de3690a5d0f" title=" " alt="" coords="456,31,594,57"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="409,41,441,41,441,47,409,47"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="398,55,462,74,461,79,396,61"/>
+</map>

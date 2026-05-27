@@ -1,0 +1,7 @@
+<map id="PCD_SelfTest" name="PCD_SelfTest">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,31,111,57"/>
+<area shape="rect" id="Node000002" href="$d1/dcf/mfrc522_8c.html#a36b15d86f0b4515756941de3690a5d0f" title=" " alt="" coords="159,5,296,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="111,33,143,29,144,34,112,39"/>
+<area shape="rect" id="Node000003" href="$d1/dcf/mfrc522_8c.html#af12d4652b1c770c2b1bf1e24017da784" title=" " alt="" coords="159,56,296,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="112,49,144,54,143,59,111,55"/>
+</map>

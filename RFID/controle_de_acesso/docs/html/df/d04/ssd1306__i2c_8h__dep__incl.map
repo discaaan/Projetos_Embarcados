@@ -1,0 +1,11 @@
+<map id="include/ssd1306_i2c.h" name="include/ssd1306_i2c.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="90,5,240,32"/>
+<area shape="rect" id="Node000002" href="$db/d85/ssd1306_8h.html" title=" " alt="" coords="27,80,154,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="143,45,105,82,102,78,140,41"/>
+<area shape="rect" id="Node000005" href="$d9/d94/ssd1306__i2c_8c.html" title=" " alt="" coords="178,80,305,107"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="191,41,230,78,226,82,187,45"/>
+<area shape="rect" id="Node000003" href="$da/dbb/controle__de__acesso_8h.html" title=" " alt="" coords="24,155,157,197"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="93,122,93,154,88,154,88,122"/>
+<area shape="rect" id="Node000004" href="$d0/dfa/controle__de__acesso_8c.html" title="Implementação de um sistema de controle de acesso físico com autenticação via cartão RFID." alt="" coords="5,245,176,272"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="93,213,93,245,88,245,88,213"/>
+</map>

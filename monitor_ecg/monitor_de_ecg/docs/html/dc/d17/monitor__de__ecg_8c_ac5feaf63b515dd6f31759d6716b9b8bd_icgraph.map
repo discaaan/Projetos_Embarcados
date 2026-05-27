@@ -1,0 +1,8 @@
+<map id="set_led_rgb" name="set_led_rgb">
+<area shape="rect" id="Node000001" title="Define o estado dos LEDs do LED RGB." alt="" coords="239,31,327,57"/>
+<area shape="rect" id="Node000002" href="$dc/d17/monitor__de__ecg_8c.html#af70831f77e53f25f784124a37f7e7c5e" title="Rotina de introdução do sistema." alt="" coords="103,5,191,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="223,36,191,29,192,24,224,30"/>
+<area shape="rect" id="Node000003" href="$dc/d17/monitor__de__ecg_8c.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Configura o sistema e executa o laço principal (máquina de estados)." alt="" coords="5,31,55,57"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="224,47,55,47,55,41,224,41"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="88,34,55,41,54,36,87,29"/>
+</map>

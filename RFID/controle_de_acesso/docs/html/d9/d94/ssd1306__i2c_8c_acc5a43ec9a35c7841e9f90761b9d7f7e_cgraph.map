@@ -1,0 +1,9 @@
+<map id="render_on_display" name="render_on_display">
+<area shape="rect" id="Node000001" title="Atualiza uma parte do display com uma área de renderização." alt="" coords="5,31,132,57"/>
+<area shape="rect" id="Node000002" href="$d9/d94/ssd1306__i2c_8c.html#a7e18a42742d08329312e5f45a7608baa" title="Copia buffer de referência num novo buffer, a fim de adicionar o byte de controle desde o início." alt="" coords="204,5,348,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="132,34,188,27,189,32,132,39"/>
+<area shape="rect" id="Node000003" href="$d9/d94/ssd1306__i2c_8c.html#a030c7955bd0f952a30e95e121b068738" title="Envia uma lista de comandos ao hardware." alt="" coords="180,56,373,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="132,49,164,53,164,58,132,54"/>
+<area shape="rect" id="Node000004" href="$d9/d94/ssd1306__i2c_8c.html#a2cc806c43bddcc51a8624cca4dfb0a73" title="Processo de escrita do i2c espera um byte de controle, seguido por dados." alt="" coords="421,56,590,83"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="373,67,405,67,405,72,373,72"/>
+</map>

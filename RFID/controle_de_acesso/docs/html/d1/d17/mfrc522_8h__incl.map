@@ -1,0 +1,13 @@
+<map id="include/mfrc522.h" name="include/mfrc522.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="149,5,273,32"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,80,70,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="182,35,83,76,81,71,180,30"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="94,80,154,107"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="197,35,152,72,149,68,194,30"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="179,80,243,107"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="214,33,214,64,208,64,208,33"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="266,80,358,107"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="230,30,284,68,280,73,227,35"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="382,80,488,107"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="251,30,382,72,380,77,249,35"/>
+</map>

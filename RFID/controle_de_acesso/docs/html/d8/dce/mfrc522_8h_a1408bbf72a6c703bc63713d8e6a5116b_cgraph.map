@@ -1,0 +1,13 @@
+<map id="PCD_CalculateCRC" name="PCD_CalculateCRC">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,56,148,83"/>
+<area shape="rect" id="Node000002" href="$d1/dcf/mfrc522_8c.html#a36b15d86f0b4515756941de3690a5d0f" title=" " alt="" coords="418,5,555,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="101,53,144,33,195,16,249,8,303,5,403,7,403,13,303,10,249,13,196,21,146,37,103,58"/>
+<area shape="rect" id="Node000003" href="$d1/dcf/mfrc522_8c.html#adb83d5ff6c6a2f6c463e128c624ce609" title=" " alt="" coords="196,31,370,57"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="148,58,180,54,180,59,148,63"/>
+<area shape="rect" id="Node000004" href="$d1/dcf/mfrc522_8c.html#af12d4652b1c770c2b1bf1e24017da784" title=" " alt="" coords="418,56,555,83"/>
+<area shape="poly" id="edge6_Node000001_Node000004" title=" " alt="" coords="148,67,403,67,403,72,148,72"/>
+<area shape="rect" id="Node000005" href="$d1/dcf/mfrc522_8c.html#a6dec618235abd59764302dd5c9dc48ac" title=" " alt="" coords="210,132,356,159"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="116,81,197,111,231,124,229,129,195,116,114,86"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="370,30,402,26,403,32,371,36"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="371,52,404,56,403,62,370,58"/>
+</map>

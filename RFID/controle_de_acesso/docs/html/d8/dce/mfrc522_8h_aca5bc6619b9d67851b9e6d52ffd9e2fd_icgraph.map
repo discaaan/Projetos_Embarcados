@@ -1,0 +1,16 @@
+<map id="PICC_HaltA" name="PICC_HaltA">
+<area shape="rect" id="Node000001" title=" " alt="" coords="570,89,665,116"/>
+<area shape="rect" id="Node000002" href="$d1/dcf/mfrc522_8c.html#aae366e82e716d96e7ddbdf73bbf1a754" title=" " alt="" coords="335,31,519,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="564,86,522,72,482,60,484,55,523,67,565,81"/>
+<area shape="rect" id="Node000005" href="$d1/dcf/mfrc522_8c.html#ab365ce740ca8192702711ba0072ecb36" title=" " alt="" coords="332,81,522,124"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="555,105,523,105,523,100,555,100"/>
+<area shape="rect" id="Node000006" href="$d1/dcf/mfrc522_8c.html#ab4b1689db50116ae0fc884aa03851ab8" title=" " alt="" coords="122,115,265,141"/>
+<area shape="poly" id="edge7_Node000001_Node000006" title=" " alt="" coords="572,125,523,139,455,146,386,148,265,140,266,135,386,142,455,141,522,133,571,119"/>
+<area shape="rect" id="Node000003" href="$d1/dcf/mfrc522_8c.html#a927c56cd7e97d943be78e035de3c451f" title=" " alt="" coords="134,5,252,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="319,35,253,28,253,22,320,30"/>
+<area shape="rect" id="Node000004" href="$d1/dcf/mfrc522_8c.html#a31a9676f18b0f9e67c1fc2af1557b64a" title=" " alt="" coords="103,56,284,83"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="320,58,285,62,284,57,319,53"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="317,117,266,123,265,118,316,112"/>
+<area shape="rect" id="Node000007" href="$d0/dfa/controle__de__acesso_8c.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Configura o sistema e executa o laço principal (máquina de estados)." alt="" coords="5,115,55,141"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="106,131,55,131,55,125,106,125"/>
+</map>

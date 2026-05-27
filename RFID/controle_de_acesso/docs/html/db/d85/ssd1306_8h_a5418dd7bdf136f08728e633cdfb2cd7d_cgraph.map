@@ -1,0 +1,5 @@
+<map id="ssd1306_draw_char" name="ssd1306_draw_char">
+<area shape="rect" id="Node000001" title="Desenha um único caractere no display." alt="" coords="5,5,143,32"/>
+<area shape="rect" id="Node000002" href="$d9/d94/ssd1306__i2c_8c.html#ae64114fa2a37affebcc48180aab38bb2" title="Adquire os pixels para um caractere (de acordo com ssd1306_font.h)." alt="" coords="191,5,315,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="143,16,175,16,175,21,143,21"/>
+</map>

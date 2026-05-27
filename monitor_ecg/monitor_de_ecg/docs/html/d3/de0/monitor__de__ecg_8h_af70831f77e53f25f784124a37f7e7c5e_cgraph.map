@@ -1,0 +1,19 @@
+<map id="introduction" name="introduction">
+<area shape="rect" id="Node000001" title="Rotina de introdução do sistema." alt="" coords="5,81,94,108"/>
+<area shape="rect" id="Node000002" href="$d9/d94/ssd1306__i2c_8c.html#acc5a43ec9a35c7841e9f90761b9d7f7e" title=" " alt="" coords="151,31,277,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="93,79,153,60,154,65,95,84"/>
+<area shape="rect" id="Node000006" href="$dc/d17/monitor__de__ecg_8c.html#ac5feaf63b515dd6f31759d6716b9b8bd" title="Define o estado dos LEDs do LED RGB." alt="" coords="170,81,258,108"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="94,92,154,92,154,97,94,97"/>
+<area shape="rect" id="Node000007" href="$d9/d94/ssd1306__i2c_8c.html#a9a273c38bc5db3ac5df358ebb34e80c9" title=" " alt="" coords="142,132,286,159"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="95,106,154,124,153,129,93,111"/>
+<area shape="rect" id="Node000003" href="$d9/d94/ssd1306__i2c_8c.html#a7e18a42742d08329312e5f45a7608baa" title=" " alt="" coords="358,5,503,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="277,34,343,26,343,32,277,39"/>
+<area shape="rect" id="Node000004" href="$d9/d94/ssd1306__i2c_8c.html#a030c7955bd0f952a30e95e121b068738" title=" " alt="" coords="334,56,527,83"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="277,49,319,54,318,59,277,54"/>
+<area shape="rect" id="Node000005" href="$d9/d94/ssd1306__i2c_8c.html#a2cc806c43bddcc51a8624cca4dfb0a73" title=" " alt="" coords="575,56,745,83"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="527,67,560,67,560,72,527,72"/>
+<area shape="rect" id="Node000008" href="$d9/d94/ssd1306__i2c_8c.html#a5418dd7bdf136f08728e633cdfb2cd7d" title=" " alt="" coords="362,132,499,159"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="286,143,347,143,347,148,286,148"/>
+<area shape="rect" id="Node000009" href="$d9/d94/ssd1306__i2c_8c.html#ae64114fa2a37affebcc48180aab38bb2" title=" " alt="" coords="598,132,722,159"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="499,143,582,143,582,148,499,148"/>
+</map>

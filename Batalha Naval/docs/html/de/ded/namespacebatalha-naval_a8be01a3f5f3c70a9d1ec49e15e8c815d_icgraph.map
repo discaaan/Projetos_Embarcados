@@ -1,0 +1,7 @@
+<map id="batalha&#45;naval.selecionar_posicao" name="batalha&#45;naval.selecionar_posicao">
+<area shape="rect" id="Node000001" title="Atualiza a linha e a coluna do cursor de acordo com a movimentação do joystick." alt="" coords="208,27,369,69"/>
+<area shape="rect" id="Node000002" href="$de/ded/namespacebatalha-naval.html#a398e1e994c58b43eec0d9c6da8537d86" title="Implementa a batalha." alt="" coords="13,5,152,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="192,37,152,31,153,26,193,32"/>
+<area shape="rect" id="Node000003" href="$de/ded/namespacebatalha-naval.html#a77b1b2df4f33a35af72a25092faa21ed" title="Implementa a etapa de posicionamento dos barcos." alt="" coords="5,56,160,99"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="193,64,160,69,160,64,192,59"/>
+</map>

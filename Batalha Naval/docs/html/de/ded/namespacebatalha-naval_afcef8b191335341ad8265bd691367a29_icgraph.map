@@ -1,0 +1,13 @@
+<map id="batalha&#45;naval.apagar_matriz" name="batalha&#45;naval.apagar_matriz">
+<area shape="rect" id="Node000001" title="Apaga a matriz de LEDs." alt="" coords="216,123,357,165"/>
+<area shape="rect" id="Node000002" href="$de/ded/namespacebatalha-naval.html#a398e1e994c58b43eec0d9c6da8537d86" title="Implementa a batalha." alt="" coords="17,5,156,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="252,114,213,79,166,46,141,35,143,30,169,42,216,74,256,110"/>
+<area shape="rect" id="Node000003" href="$de/ded/namespacebatalha-naval.html#aef3ff3b3e9da6a213a5bf50a2e52a5ca" title="Implementa a etapa de revisão e confirmação do ataque." alt="" coords="8,56,165,99"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="205,120,152,102,154,97,207,115"/>
+<area shape="rect" id="Node000004" href="$de/ded/namespacebatalha-naval.html#afe40e48772e25000a34129691f1aa040" title="Implementa a etapa de revisão e confirmação das posições dos barcos." alt="" coords="8,123,165,165"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="200,147,165,147,165,141,200,141"/>
+<area shape="rect" id="Node000005" href="$de/ded/namespacebatalha-naval.html#a2411ca0fb84d6b557da71b3fb8f75f07" title="Faz uma introdução visual do jogo, isto é, escreve o nome no display e faz o logotipo (barco) piscar ..." alt="" coords="5,189,168,216"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="202,171,135,191,134,186,201,166"/>
+<area shape="rect" id="Node000006" href="$de/ded/namespacebatalha-naval.html#a77b1b2df4f33a35af72a25092faa21ed" title="Implementa a etapa de posicionamento dos barcos." alt="" coords="9,240,164,283"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="248,177,169,230,146,242,144,237,166,226,245,173"/>
+</map>

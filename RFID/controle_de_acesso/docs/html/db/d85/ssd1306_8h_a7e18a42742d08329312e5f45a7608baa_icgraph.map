@@ -1,0 +1,16 @@
+<map id="ssd1306_send_buffer" name="ssd1306_send_buffer">
+<area shape="rect" id="Node000001" title="Copia buffer de referência num novo buffer, a fim de adicionar o byte de controle desde o início." alt="" coords="438,81,583,108"/>
+<area shape="rect" id="Node000002" href="$d9/d94/ssd1306__i2c_8c.html#acc5a43ec9a35c7841e9f90761b9d7f7e" title="Atualiza uma parte do display com uma área de renderização." alt="" coords="264,81,390,108"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="423,97,391,97,391,92,423,92"/>
+<area shape="rect" id="Node000003" href="$d0/dfa/controle__de__acesso_8c.html#ac1486c1dea925018d24334240a13261e" title="Limpa o display OLED." alt="" coords="111,5,208,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="281,77,190,35,192,30,283,72"/>
+<area shape="rect" id="Node000004" href="$d0/dfa/controle__de__acesso_8c.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Configura o sistema e executa o laço principal (máquina de estados)." alt="" coords="5,81,55,108"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="248,97,55,97,55,92,248,92"/>
+<area shape="rect" id="Node000005" href="$d0/dfa/controle__de__acesso_8c.html#aed45c404619392fb2df760262587d014" title="Fornece feedback visual e sonoro ao usuário em caso de negação do acesso." alt="" coords="108,107,210,133"/>
+<area shape="poly" id="edge5_Node000002_Node000005" title=" " alt="" coords="249,109,211,115,210,110,248,104"/>
+<area shape="rect" id="Node000006" href="$d0/dfa/controle__de__acesso_8c.html#a057627c60db453eed145248110333c77" title="Fornece feedback visual e sonoro ao usuário em caso de liberação do acesso." alt="" coords="103,157,216,184"/>
+<area shape="poly" id="edge7_Node000002_Node000006" title=" " alt="" coords="283,117,217,148,192,159,190,154,215,143,281,112"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="122,42,104,53,54,83,52,79,101,48,119,38"/>
+<area shape="poly" id="edge6_Node000005_Node000004" title=" " alt="" coords="92,110,55,102,56,97,93,104"/>
+<area shape="poly" id="edge8_Node000006_Node000004" title=" " alt="" coords="110,153,101,148,47,111,50,106,104,143,113,148"/>
+</map>

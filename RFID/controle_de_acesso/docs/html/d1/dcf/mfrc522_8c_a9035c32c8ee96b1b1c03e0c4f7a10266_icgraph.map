@@ -1,0 +1,9 @@
+<map id="PCD_Init" name="PCD_Init">
+<area shape="rect" id="Node000001" title=" " alt="" coords="330,5,406,32"/>
+<area shape="rect" id="Node000002" href="$d0/dfa/controle__de__acesso_8c.html#a4b4188dd9c3e033242c2c976ddb28e7f" title="Configura o módulo RFID." alt="" coords="204,5,282,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="315,21,283,21,283,16,315,16"/>
+<area shape="rect" id="Node000003" href="$d0/dfa/controle__de__acesso_8c.html#a4fc01d736fe50cf5b977f755b675f11d" title="Configura o sitema." alt="" coords="103,5,156,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="189,21,156,21,156,16,189,16"/>
+<area shape="rect" id="Node000004" href="$d0/dfa/controle__de__acesso_8c.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Configura o sistema e executa o laço principal (máquina de estados)." alt="" coords="5,5,55,32"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="87,21,55,21,55,16,87,16"/>
+</map>
